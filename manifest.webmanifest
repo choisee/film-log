@@ -1,0 +1,1 @@
+{"name":"FilmLog Retro Photo Studio","short_name":"FilmLog","description":"A pocket darkroom for your photos.","lang":"en","start_url":"./","scope":"./","display":"standalone","background_color":"#f1eadc","theme_color":"#f1eadc","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
