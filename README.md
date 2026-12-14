@@ -40,4 +40,4 @@ The PWA app shell consists of `manifest.webmanifest`, `icon.svg`, and `sw.js` in
 
 ## Project limits
 
-This is an MVP, not a security-audited product. It does not provide account protection, guaranteed secure storage, calibrated LUT rendering, EXIF preservation, film-roll management, or darkroom development workflow. Browser behavior and available camera features vary by device.
+This is an MVP, not a security-audited product. It does not provide account protection, guaranteed secure storage, camera-calibrated LUT rendering, EXIF preservation, film-roll management, or darkroom development workflow. The visual preset is an approximate implementation based on the provided reference image, not a verified reproduction. Browser behavior and available camera features vary by device.
